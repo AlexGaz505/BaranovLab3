@@ -1,16 +1,16 @@
-using System;
+﻿using System;
 using System.Runtime.InteropServices;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace Baranov_Dialog
+namespace Gazdik_Dialog
 {
     public partial class Form1 : Form
     {
-        [DllImport("Baranov_DLLTCP.dll", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Unicode)]
+        [DllImport("Gazdik_DLLTCP.dll", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Unicode)]
         public static extern void SendNetworkMessage(int target, int command, string text);
 
-        [DllImport("Baranov_DLLTCP.dll", CallingConvention = CallingConvention.Cdecl)]
+        [DllImport("Gazdik_DLLTCP.dll", CallingConvention = CallingConvention.Cdecl)]
         public static extern int ReceiveSyncInfo();
 
         private int currentThreadCount = -1;

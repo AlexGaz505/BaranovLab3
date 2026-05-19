@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59 d17.14
+MinimumVisualStudioVersion = 17.0.31903.59
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Gazdik_Console", "Gazdik_Console.vcxproj", "{FDEAB2E1-0268-40FB-BE66-E65DA982771C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FDEAB2E1-0268-40FB-BE66-E65DA982771C}.Debug|x64.ActiveCfg = Debug|x64
+		{FDEAB2E1-0268-40FB-BE66-E65DA982771C}.Debug|x64.Build.0 = Debug|x64
+		{FDEAB2E1-0268-40FB-BE66-E65DA982771C}.Debug|x86.ActiveCfg = Debug|Win32
+		{FDEAB2E1-0268-40FB-BE66-E65DA982771C}.Debug|x86.Build.0 = Debug|Win32
+		{FDEAB2E1-0268-40FB-BE66-E65DA982771C}.Release|x64.ActiveCfg = Release|x64
+		{FDEAB2E1-0268-40FB-BE66-E65DA982771C}.Release|x64.Build.0 = Release|x64
+		{FDEAB2E1-0268-40FB-BE66-E65DA982771C}.Release|x86.ActiveCfg = Release|Win32
+		{FDEAB2E1-0268-40FB-BE66-E65DA982771C}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {981953DE-AC43-481A-86EB-9DE5AA2A655B}
+	EndGlobalSection
+EndGlobal
